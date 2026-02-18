@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Tech - Podcast Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-broadcast-pin me-2"></i>The Daily Tech
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#trending">Trending</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#continue">Continue Listening</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#new">New Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#daily-mix">Daily Mix</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-3">The Daily Tech</h1>
+                    <p class="lead text-muted mb-2">Sarah Chen</p>
+                    <p class="text-muted mb-4">Your daily dose of technology news, trends, and insights from Silicon Valley and beyond.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary btn-lg px-4">
+                            <i class="bi bi-play-fill me-2"></i>Listen Now
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg px-4">View Show</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=600&fit=crop" 
+                             alt="The Daily Tech" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Now Section -->
+    <section id="trending" class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Trending Now</h2>
+                <a href="#" class="text-decoration-none">See all <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=400&fit=crop" 
+                             alt="The Daily Tech" class="podcast-image">
+                        <h6 class="mt-3 mb-1">The Daily Tech</h6>
+                        <p class="text-muted small mb-0">Sarah Chen</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1509475826633-fed577a2c71b?w=400&h=400&fit=crop" 
+                             alt="Mystery Files" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Mystery Files</h6>
+                        <p class="text-muted small mb-0">Detective Audio</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1527224538127-2104bb71c51b?w=400&h=400&fit=crop" 
+                             alt="Laugh Track" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Laugh Track</h6>
+                        <p class="text-muted small mb-0">Comedy Central</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=400&h=400&fit=crop" 
+                             alt="Science Unlocked" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Science Unlocked</h6>
+                        <p class="text-muted small mb-0">Dr. Maya Williams</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&h=400&fit=crop" 
+                             alt="Morning Briefing" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Morning Briefing</h6>
+                        <p class="text-muted small mb-0">Global News Network</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=400&h=400&fit=crop" 
+                             alt="Startup Stories" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Startup Stories</h6>
+                        <p class="text-muted small mb-0">Venture Voice</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Continue Listening Section -->
+    <section id="continue" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4">Continue Listening</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="episode-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=400&fit=crop" 
+                                 alt="Episode" class="episode-image">
+                            <div class="play-overlay">
+                                <i class="bi bi-play-circle-fill"></i>
+                            </div>
+                        </div>
+                        <div class="episode-content">
+                            <h6 class="mb-2">The AI Revolution: What's Next?</h6>
+                            <p class="text-muted small mb-1">The Daily Tech</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted small">2024-01-15</span>
+                                <span class="badge bg-secondary">45:32</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="episode-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=400&fit=crop" 
+                                 alt="Episode" class="episode-image">
+                            <div class="play-overlay">
+                                <i class="bi bi-play-circle-fill"></i>
+                            </div>
+                        </div>
+                        <div class="episode-content">
+                            <h6 class="mb-2">Apple Vision Pro: First Impressions</h6>
+                            <p class="text-muted small mb-1">The Daily Tech</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted small">2024-01-12</span>
+                                <span class="badge bg-secondary">38:15</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="episode-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1509475826633-fed577a2c71b?w=400&h=400&fit=crop" 
+                                 alt="Episode" class="episode-image">
+                            <div class="play-overlay">
+                                <i class="bi bi-play-circle-fill"></i>
+                            </div>
+                        </div>
+                        <div class="episode-content">
+                            <h6 class="mb-2">The Disappearance of Flight 370</h6>
+                            <p class="text-muted small mb-1">Mystery Files</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted small">2024-01-14</span>
+                                <span class="badge bg-secondary">52:48</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="episode-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1527224538127-2104bb71c51b?w=400&h=400&fit=crop" 
+                                 alt="Episode" class="episode-image">
+                            <div class="play-overlay">
+                                <i class="bi bi-play-circle-fill"></i>
+                            </div>
+                        </div>
+                        <div class="episode-content">
+                            <h6 class="mb-2">Comedy Gold: Best of 2023</h6>
+                            <p class="text-muted small mb-1">Laugh Track</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted small">2024-01-10</span>
+                                <span class="badge bg-secondary">1:02:30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Releases Section -->
+    <section id="new" class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">New Releases</h2>
+                <a href="#" class="text-decoration-none">See all <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1527224538127-2104bb71c51b?w=400&h=400&fit=crop" 
+                             alt="Laugh Track" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Laugh Track</h6>
+                        <p class="text-muted small mb-0">Comedy Central</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=400&h=400&fit=crop" 
+                             alt="Science Unlocked" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Science Unlocked</h6>
+                        <p class="text-muted small mb-0">Dr. Maya Williams</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&h=400&fit=crop" 
+                             alt="Morning Briefing" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Morning Briefing</h6>
+                        <p class="text-muted small mb-0">Global News Network</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=400&h=400&fit=crop" 
+                             alt="Startup Stories" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Startup Stories</h6>
+                        <p class="text-muted small mb-0">Venture Voice</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=400&fit=crop" 
+                             alt="Mindful Moments" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Mindful Moments</h6>
+                        <p class="text-muted small mb-0">Wellness Weekly</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="podcast-card">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=400&fit=crop" 
+                             alt="Future Forward" class="podcast-image">
+                        <h6 class="mt-3 mb-1">Future Forward</h6>
+                        <p class="text-muted small mb-0">Innovation Lab</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Mix Section -->
+    <section id="daily-mix" class="py-5">
+        <div class="container">
+            <div class="text-center py-5">
+                <i class="bi bi-music-note-list display-1 text-muted mb-3"></i>
+                <h3 class="mb-3">Daily Mix</h3>
+                <p class="text-muted mb-4">Select an episode to start listening</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-broadcast-pin me-2"></i>The Daily Tech</h5>
+                    <p class="text-muted small">Your daily dose of technology news and insights.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="mb-3">
+                        <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-light"><i class="bi bi-youtube"></i></a>
+                    </div>
+                    <p class="text-muted small mb-0">&copy; 2024 The Daily Tech. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
